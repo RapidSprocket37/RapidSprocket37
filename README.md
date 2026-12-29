@@ -1,16 +1,26 @@
-## Hi there 👋
+# Sup, I'm RapidSprocket37
 
-<!--
-**RapidSprocket37/RapidSprocket37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer who is into astronomy and sketching
 
-Here are some ideas to get you started:
+> Hello world! I'm a self-taught programmer. Enjoys writing TypeScript & Next.js. Enjoys fermentation. Speaks Serbian. 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly web performance and clean code.
+
+**What are you working on right now?**
+Learning Perl and Lua; Exploring performance; Building a tool that scratches my own itch.
+
+**What do you do?**
+I'm a platform engineer. Here for the commits. Based in Santiago.
+
+**What do you do outside of code?**
+Into mechanical keyboards. Happiest with a coffee and a blank page.
+
+**What do you work with?**
+Bash, JavaScript, Zig, Python, C#, C++ & Python, Python, Go & Rust.
+
+_Happy coding!_
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
